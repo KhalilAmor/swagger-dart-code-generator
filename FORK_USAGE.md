@@ -9,7 +9,7 @@ The original swagger_dart_code_generator v3.0.3 depends on `build ^2.4.2`, which
 ## Changes from Original
 
 - Updated `build` from 2.4.2 to ^3.0.0
-- Updated `dart_style` to 3.0.1 (compatible with analyzer ^7.4.0)
+- Updated `dart_style` to ^3.1.0
 - Updated `json_serializable` to 6.10.0
 - Updated `build_runner` to ^2.7.0
 - Added `path` as explicit dependency
@@ -59,7 +59,7 @@ https://pub.dev/packages/swagger_dart_code_generator
 This fork is compatible with:
 - `build: ^3.0.0`
 - `stacked_generator: ^2.0.0`
-- `dart_style: 3.0.1`
+- `dart_style: ^3.1.0`
 - `json_serializable: 6.10.0`
 - `analyzer: ^7.4.0`
 - Dart SDK: >=3.0.0 <4.0.0
