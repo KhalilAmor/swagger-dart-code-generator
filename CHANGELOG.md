@@ -1,3 +1,14 @@
+# 3.1.0-build3.0
+
+* Updated build dependency to ^3.0.0 for compatibility with latest stacked_generator
+* Updated dart_style to 3.0.1
+* Updated json_serializable to 6.10.0
+* Updated build_runner to ^2.7.0  
+* Updated chopper_generator to 8.3.0 (in example)
+* Added path as explicit dependency
+* Fixed deprecated whereNotNull usage
+* This is a fork maintained for build ^3.0.0 compatibility
+
 # 3.0.3
 
 * Added new generation option `include_null_query_vars`
